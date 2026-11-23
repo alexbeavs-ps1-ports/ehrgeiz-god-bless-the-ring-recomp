@@ -1,0 +1,41 @@
+{
+  "cue_path": "disc/Ehrgeiz - God Bless the Ring (Europe).cue",
+  "cue_name": "Ehrgeiz - God Bless the Ring (Europe).cue",
+  "bin_name": "Ehrgeiz - God Bless the Ring (Europe).bin",
+  "track_count": 1,
+  "data_track_size": 697570272,
+  "data_track_md5": "c7ef26c233d2b3550f0af879c03e2db2",
+  "data_track_sha1": "a9432aec09fd309ef2c66d14986d5e740da2e2be",
+  "data_track_crc32": "89cadaf4",
+  "boot_exe": "SLES_021.11",
+  "serial": "SLES-02111",
+  "serial_exe": "SLES_021.11",
+  "volume_id": "SLES_021.11",
+  "display_name": "Ehrgeiz - God Bless the Ring",
+  "load_address": "0x80010000",
+  "entry_pc": "0x800105A8",
+  "text_size": "0x00006800",
+  "stack_base": "0x801FFFF0",
+  "require_cue": true,
+  "required_disc_fp": "f08d0b9a48395ad52a78c1a9d47555441855e4a0408f9befde3bab2614a929e0",
+  "boot_exe_sha256": "0b82de796373954c318287742fde2798a07c7b06557e48824a9f298b69749d27",
+  "boot_exe_size": 28672,
+  "boot_exe_page_crc32": [
+    "55ba88e3",
+    "208ab410",
+    "a156c731",
+    "723fa557",
+    "bf05f4d6",
+    "c71c0011",
+    "bb0c928f"
+  ],
+  "seed_count": 59,
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

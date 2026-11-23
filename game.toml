@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "Ehrgeiz - God Bless the Ring"
+id = "SLES-02111"
+players = 1
+exe = "disc/SLES_021.11"
+disc = "disc/Ehrgeiz - God Bless the Ring (Europe).cue"
+discs = ["disc/Ehrgeiz - God Bless the Ring (Europe).cue"]
+disc_serials = ["SLES-02111"]
+load_address = "0x80010000"
+entry_pc = "0x800105A8"
+text_size = "0x00006800"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "Ehrgeiz - God Bless the Ring (Europe).bin"
+cue_name = "Ehrgeiz - God Bless the Ring (Europe).cue"
+boot_exe = "SLES_021.11"
+known_sizes = [697570272]
+known_md5 = [
+  "c7ef26c233d2b3550f0af879c03e2db2",
+]
+known_sha1 = [
+  "a9432aec09fd309ef2c66d14986d5e740da2e2be",
+]
+known_crc32 = [
+  "89cadaf4",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5552.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "Ehrgeiz - God Bless the Ring Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "f08d0b9a48395ad52a78c1a9d47555441855e4a0408f9befde3bab2614a929e0"
